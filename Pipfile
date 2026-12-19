@@ -1,0 +1,11 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+click = ">=8.1,<9"
+tabulate = ">=0.9,<1"
+
+[dev-packages]
+pytest = ">=8,<10"

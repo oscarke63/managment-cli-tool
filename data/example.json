@@ -1,0 +1,15 @@
+{
+  "users": ["Alex", "Sam"],
+  "projects": [
+    {"title": "CLI Tool", "user": "Alex"},
+    {"title": "Docs", "user": "Sam"}
+  ],
+  "tasks": [
+    {
+      "title": "Review help text",
+      "projects": ["CLI Tool", "Docs"],
+      "contributors": ["Alex", "Sam"],
+      "complete": false
+    }
+  ]
+}
